@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Amit Ranjan, Customer Success</title>
+<meta name="description" content="Amit Ranjan, Senior Customer Success Manager. 6+ years of experience, 3+ in B2B SaaS. Enterprise account ownership, retention, renewals and building CS functions from scratch.">
+<meta name="author" content="Amit Ranjan">
+
+<!-- How the link looks when shared on LinkedIn, WhatsApp, Slack -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Amit Ranjan, Customer Success">
+<meta property="og:description" content="Senior Customer Success Manager. I own the accounts you can't afford to lose.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Amit Ranjan, Customer Success">
+<meta name="twitter:description" content="Senior Customer Success Manager. I own the accounts you can't afford to lose.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230F5C58'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23F7F7F4' text-anchor='middle'%3EAR%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap">
+
+<style>
+:root{
+  --paper:#F7F7F4;
+  --ink:#16181C;
+  --muted:#5E6570;
+  --rule:#D8D8D1;
+  --accent:#0F5C58;
+  --accent-soft:#E2EDEB;
+  --display:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --body:"Source Sans 3",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#111315;
+    --ink:#E8E8E3;
+    --muted:#9199A3;
+    --rule:#2A2E33;
+    --accent:#6FC7BE;
+    --accent-soft:#17302E;
+    color-scheme:dark;
+  }
+}
+
+*{box-sizing:border-box}
+img{max-width:100%}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:16px;
+  line-height:1.6;
+  margin:0;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{
+  max-width:860px;
+  margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:56px 72px;
+}
+
+/* ---- masthead ---- */
+.mast{display:flex;flex-direction:column;gap:18px}
+.eyebrow{
+  font-family:var(--mono);
+  font-size:11px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--muted);
+}
+.eyebrow.name{
+  color:var(--accent);
+  font-weight:500;
+  font-size:15px;
+  letter-spacing:.18em;
+}
+.idline{display:flex;flex-direction:column;gap:10px}
+.idline p{margin:0}
+.idline .eyebrow:not(.name){font-size:12.5px;letter-spacing:.16em}
+h1{
+  font-family:var(--display);
+  font-weight:400;
+  font-size:clamp(2.6rem,7vw,4.25rem);
+  line-height:1.02;
+  letter-spacing:-.01em;
+  margin:0;
+  text-wrap:balance;
+}
+h1 em{font-style:italic;color:var(--accent)}
+.standfirst{
+  font-size:clamp(1.05rem,2.4vw,1.2rem);
+  color:var(--muted);
+  max-width:60ch;
+  margin:0;
+}
+.open-to{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  align-self:flex-start;
+  font-family:var(--mono);
+  font-size:11.5px;
+  letter-spacing:.06em;
+  background:var(--accent-soft);
+  color:var(--accent);
+  border-radius:2px;
+  padding:6px 10px;
+}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+
+/* ---- figures ---- */
+.figures{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:28px 24px;
+  border-top:1px solid var(--rule);
+  border-bottom:1px solid var(--rule);
+  padding-block:28px;
+  margin-block:48px;
+}
+.fig{display:flex;flex-direction:column;gap:4px;min-width:0}
+.fig b{
+  font-family:var(--display);
+  font-weight:400;
+  font-size:2.5rem;
+  line-height:1;
+  font-variant-numeric:tabular-nums;
+}
+.fig span{font-size:13.5px;color:var(--muted);line-height:1.4}
+
+/* ---- ledger rows ---- */
+section{
+  display:grid;
+  grid-template-columns:132px 1fr;
+  gap:32px;
+  padding-block:40px;
+  border-bottom:1px solid var(--rule);
+}
+section:last-of-type{border-bottom:none}
+.rail{min-width:0}
+.rail h2{
+  font-family:var(--mono);
+  font-size:11px;
+  font-weight:500;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin:4px 0 0;
+}
+.col{min-width:0;display:flex;flex-direction:column;gap:20px}
+.col > p{margin:0;max-width:62ch}
+.lead{
+  font-family:var(--display);
+  font-size:clamp(1.35rem,3.2vw,1.7rem);
+  line-height:1.3;
+  margin:0;
+  text-wrap:balance;
+}
+
+ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:baseline}
+li::before{
+  content:"";
+  width:5px;height:5px;
+  border-radius:50%;
+  background:var(--accent);
+  transform:translateY(-2px);
+}
+li > div{min-width:0}
+li strong{font-weight:600}
+li small{display:block;color:var(--muted);font-size:14.5px;line-height:1.5}
+
+/* ---- the system block ---- */
+.system{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:1px;
+  background:var(--rule);
+  border:1px solid var(--rule);
+  border-radius:3px;
+  overflow:hidden;
+}
+.piece{
+  background:var(--paper);
+  padding:18px 18px 20px;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  min-width:0;
+}
+.piece .n{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--accent)}
+.piece h3{font-family:var(--body);font-size:15px;font-weight:600;margin:0}
+.piece p{margin:0;font-size:14px;color:var(--muted);line-height:1.5}
+
+/* ---- timeline ---- */
+.tl{display:flex;flex-direction:column;gap:0}
+.job{
+  display:grid;
+  grid-template-columns:1fr auto;
+  gap:8px 20px;
+  padding-block:13px;
+  border-bottom:1px dotted var(--rule);
+  align-items:baseline;
+}
+.job:last-child{border-bottom:none}
+.job .role{font-weight:600;min-width:0}
+.job .role small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+.job .yr{
+  font-family:var(--mono);
+  font-size:12.5px;
+  color:var(--muted);
+  font-variant-numeric:tabular-nums;
+  white-space:nowrap;
+}
+
+/* ---- footer ---- */
+footer{
+  margin-top:48px;
+  padding-top:28px;
+  border-top:2px solid var(--ink);
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px 32px;
+  align-items:baseline;
+}
+footer p{margin:0;font-family:var(--display);font-size:1.5rem}
+.contact{display:flex;flex-wrap:wrap;gap:6px 20px;font-family:var(--mono);font-size:13px}
+.contact span{color:var(--muted)}
+.contact a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.contact a:hover,.contact a:focus-visible{border-bottom-color:var(--accent)}
+
+@media (max-width:620px){
+  section{grid-template-columns:1fr;gap:14px;padding-block:32px}
+  .rail h2{margin-top:0}
+  .figures{gap:22px 18px}
+  .fig b{font-size:2.1rem}
+}
+
+@media print{
+  :root{--paper:#fff;--ink:#000;--accent:#0F5C58;--accent-soft:#E2EDEB;--rule:#ccc;--muted:#444}
+  .wrap{padding-block:0}
+  section{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="mast">
+    <div class="idline">
+      <p class="eyebrow name">Amit Ranjan</p>
+      <p class="eyebrow">Customer Success · SaaS · Enterprise accounts</p>
+    </div>
+    <h1>I own the accounts<br>you can't afford to <em>lose</em>.</h1>
+    <p class="standfirst">Senior Customer Success Manager with 6+ years of experience, the last 3+ in B2B SaaS. I run enterprise books end to end, and when a customer success function doesn't exist yet, I build it while running mine.</p>
+    <span class="open-to"><span class="dot"></span>Based in Delhi NCR</span>
+  </header>
+
+  <div class="figures">
+    <div class="fig"><b>91%</b><span>Customer retention rate held across the years</span></div>
+    <div class="fig"><b>3&times;</b><span>Portfolio growth over two years</span></div>
+    <div class="fig"><b>25+</b><span>Enterprise and SMB accounts owned today</span></div>
+    <div class="fig"><b>75+</b><span>Accounts covered by the outreach system I built</span></div>
+  </div>
+
+  <section>
+    <div class="rail"><h2>The work</h2></div>
+    <div class="col">
+      <p class="lead">Full lifecycle ownership: onboarding, adoption, escalations, renewals, expansion.</p>
+      <ul>
+        <li><div><strong>Onboarding and adoption</strong><small>Getting a new customer from signed contract to actually using the product the way it was sold to them. Most churn is decided here, not at renewal.</small></div></li>
+        <li><div><strong>Escalation management</strong><small>Critical issues end to end, working with engineering on root cause and staying in front of the customer until it's closed. I don't hand clients off to a ticket queue.</small></div></li>
+        <li><div><strong>Renewals and expansion</strong><small>Running renewal conversations on evidence: usage, value delivered, issues resolved, instead of relationship goodwill alone. Three SMB accounts upgraded to enterprise tier in my last role.</small></div></li>
+        <li><div><strong>Churn and win-back</strong><small>The accounts that have already gone quiet or already said no. This is the part of the job most of my results come from.</small></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail"><h2>What I built</h2></div>
+    <div class="col">
+      <p class="lead">I joined a customer success team early, before there was a process. So I built one.</p>
+      <p>There was a portfolio and no way to tell which accounts were in trouble until they left. Four pieces, built while carrying a full book:</p>
+      <div class="system">
+        <div class="piece"><span class="n">01</span><h3>Account health scoring</h3><p>A scoring model that gives every account a current state and flags risk early, instead of relying on whoever remembers the last call.</p></div>
+        <div class="piece"><span class="n">02</span><h3>Playbooks</h3><p>One for each situation that kept repeating: poor adoption, open technical issues, wrong-fit customers, accounts gone silent, renewal risk, escalation to leadership.</p></div>
+        <div class="piece"><span class="n">03</span><h3>Monthly outreach cycle</h3><p>Accounts tiered by health, touchpoints scheduled against that tier, tracked in Asana. Scaled to 75+ accounts without losing the small ones.</p></div>
+        <div class="piece"><span class="n">04</span><h3>Product feedback loop</h3><p>Support tickets analysed for the issues that kept coming back, then taken to leadership as product input instead of staying buried in a queue.</p></div>
+      </div>
+      <p>Alongside it I set up a shared team inbox so client conversations have clear ownership, and wrote the readiness and handover docs that keep account context out of one person's head. The system is now how the team works and how new CSMs are onboarded.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail"><h2>At-risk accounts</h2></div>
+    <div class="col">
+      <p class="lead">What I actually do when an account is about to leave.</p>
+      <ul>
+        <li><div><strong>Find out what really happened</strong><small>Usually it isn't the reason given on the call. It's an unresolved issue from four months ago, or a champion who left, or a promise made in the sales cycle that nobody tracked.</small></div></li>
+        <li><div><strong>Fix one thing visibly, fast</strong><small>Trust comes back through delivery, not apology. One concrete thing closed out properly does more than a recovery plan deck.</small></div></li>
+        <li><div><strong>Rebuild the relationship above the daily contact</strong><small>If the only person who knows our value is the one who stopped replying, the account is already gone. Get back to the decision maker.</small></div></li>
+        <li><div><strong>Write down what was promised</strong><small>Every account I've inherited had commitments living only in someone's head. Documented commitments are the cheapest churn prevention there is.</small></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail"><h2>Track</h2></div>
+    <div class="col">
+      <div class="tl">
+        <div class="job"><div class="role">Senior Customer Success Manager<small>B2B SaaS, digital publishing platform</small></div><div class="yr">2026 &ndash; present</div></div>
+        <div class="job"><div class="role">Customer Success Manager<small>B2B SaaS</small></div><div class="yr">2023 &ndash; 2026</div></div>
+        <div class="job"><div class="role">Assistant Category Manager<small>Quick commerce</small></div><div class="yr">2022 &ndash; 2023</div></div>
+        <div class="job"><div class="role">Senior Category Executive<small>Retail technology</small></div><div class="yr">2019 &ndash; 2021</div></div>
+        <div class="job"><div class="role">Assistant Manager<small>Financial services</small></div><div class="yr">2019</div></div>
+      </div>
+      <p>Over three years in category and key account management before customer success, which is where I learned the commercial side of client relationships: negotiation, margin, and what a customer is actually paying for.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail"><h2>Tools</h2></div>
+    <div class="col">
+      <p>Asana, HubSpot, Zoho CRM, Freshdesk, Google Sheets, Google Analytics, Slack. When a team needs a tracker or a process that doesn't exist yet, I'm usually the one who builds it.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Let's talk.</p>
+    <div class="contact">
+      <span>Email</span> <a href="mailto:amit.ranjan068@gmail.com">amit.ranjan068@gmail.com</a>
+      <span>Phone</span> <a href="tel:+918384063918">+91 83840 63918</a>
+      <span>LinkedIn</span> <a href="https://www.linkedin.com/in/mr-amitranjan" target="_blank" rel="noopener">linkedin.com/in/mr-amitranjan</a>
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>
